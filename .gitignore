@@ -1,6 +1,29 @@
+# Python
 __pycache__/
 .venv/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
 .ipynb_checkpoints/
+
+# LLM model files
 gpt2/
 Llama-2-7b/
 *.pth
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+
+# Misc
+.claude/
+.DS_Store
+.env*
+*.log
+
+# IDE
+.vscode/
+.idea/
